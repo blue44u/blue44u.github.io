@@ -1,15 +1,14 @@
 const root = document.documentElement
 const language = document.querySelector('#lang')
-const langNodes = [...document.querySelectorAll('[data-en], [data-alt], [data-label]')].map(node => {
+const langNodes = [...document.querySelectorAll('[data-zh], [data-alt], [data-label]')].map(node => {
   const attr = node.hasAttribute('data-alt') ? 'alt' : node.hasAttribute('data-label') ? 'aria-label' : ''
-  return { node, attr, zh: attr ? node.getAttribute(attr) : node.textContent,
-    en: node.dataset.en || node.dataset.alt || node.dataset.label }
+  return { node, attr, en: attr ? node.getAttribute(attr) : node.textContent,
+    zh: node.dataset.zh || node.dataset.alt || node.dataset.label }
 })
 
 function showLanguage(en) {
   root.lang = en ? 'en' : 'zh-Hans'
   language.setAttribute('aria-label', en ? '切换至中文' : 'Switch to English')
-  document.title = en ? 'Han Sun · 孙涵' : '孙涵 · Han Sun'
   for (const item of langNodes) {
     const text = en ? item.en : item.zh
     if (item.attr) item.node.setAttribute(item.attr, text)
@@ -18,13 +17,13 @@ function showLanguage(en) {
 }
 
 const url = new URL(location.href)
-showLanguage(url.searchParams.get('lang') === 'en')
+showLanguage(url.searchParams.get('lang') !== 'zh')
 language.addEventListener('click', () => {
   const en = root.lang !== 'en'
   showLanguage(en)
   const next = new URL(location.href)
-  if (en) next.searchParams.set('lang', 'en')
-  else next.searchParams.delete('lang')
+  if (en) next.searchParams.delete('lang')
+  else next.searchParams.set('lang', 'zh')
   if (next.protocol.startsWith('http')) history.replaceState(null, '', next)
 })
 
