@@ -2,7 +2,7 @@
 
 # Han Sun
 
-I’m a master’s student at Nanjing University. I use satellite microwave observations to study Arctic sea ice. I’m also interested in reconstructing 3D shapes from multi-view images.
+I’m a master’s student at Nanjing University. My current research focuses on ocean microwave remote sensing.
 
 [Personal website ↗](https://blue44u.github.io/) &nbsp; · &nbsp; [中文 ↗](https://blue44u.github.io/?lang=zh)
 
