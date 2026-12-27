@@ -26,7 +26,6 @@ B.Eng. in Remote Sensing Science and Technology · Remote sensing instrumentatio
 
 - Microwave remote sensing of Arctic sea ice
 - Multi-sensor data fusion
-- 3D computer vision
 
 ---
 

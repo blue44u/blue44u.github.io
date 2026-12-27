@@ -83,7 +83,7 @@ h3 { font-size:21px;line-height:1.45;font-weight:650 }
   .frontier:hover img {visibility:visible}
 }
 .degree strong {font-size:16px;line-height:1.5;font-weight:600;text-wrap:balance}
-.topics { display:grid;grid-template-columns:repeat(3,1fr);gap:6%; padding-top:22px }
+.topics { display:grid;grid-template-columns:repeat(2,1fr);gap:6%; padding-top:22px }
 article svg {display:block; width:46px; height:42px; stroke:var(--blue);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;margin-bottom:15px}
 .sun { stroke:#e56828;fill:#ff9551 }
 article h3 {font-size:19px}
